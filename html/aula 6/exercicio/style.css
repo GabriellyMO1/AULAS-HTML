@@ -1,0 +1,12 @@
+body {
+    background-color: rgb(255, 255, 255);
+}
+h2 {
+    background-color: rgb(158, 241, 252);
+    text-align: left;
+    font-family:Oswald;
+}
+
+p {
+    text-align: justify;
+}

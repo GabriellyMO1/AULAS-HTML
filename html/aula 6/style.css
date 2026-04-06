@@ -1,0 +1,13 @@
+body {
+    background-color: rgb(253, 246, 249);
+}
+
+h1 {
+    color: rgb(255, 182, 188);
+    text-align: center;
+    font-family:"Oswald" ;
+}
+
+p {
+    text-align: justify;
+}
